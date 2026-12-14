@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Bangladesh Income Tax Act, 2023",
+  "short_name": "Income Tax Act",
+  "description": "Searchable, installable reference for Bangladesh Income Tax Act, 2023.",
+  "lang": "bn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f7fa",
+  "theme_color": "#174b42",
+  "categories": ["education", "reference", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
