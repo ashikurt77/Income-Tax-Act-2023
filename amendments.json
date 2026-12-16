@@ -1,0 +1,1059 @@
+{
+  "source": "আয়কর পরিপত্র ২০২৬-২০২৭ (NBR), সূচি ও ধারা-ভিত্তিক আলোচনা",
+  "sourcePages": "১২–১৩৯ (পরিপত্রের মুদ্রিত পৃষ্ঠা)",
+  "legend": "নীল/অ্যাম্বার রঙে প্রদর্শিত নোট পরিপত্র থেকে; কালো মূল পাঠ আপলোডকৃত আয়কর আইন, ২০২৩ PDF থেকে।",
+  "important": "পরিপত্রটি সংশোধনের ব্যাখ্যা দেয়; অধিকাংশ ক্ষেত্রে সংশোধিত আইনের সম্পূর্ণ প্রতিস্থাপিত পাঠ উদ্ধৃত করে না। তাই এখানে পরিবর্তনের বিষয় ও সংশ্লিষ্ট উপধারা চিহ্নিত করা হয়েছে, পরিপত্রের সারাংশকে আইনটির হুবহু ভাষা হিসেবে দেখানো হয়নি। পূর্ণ আইনি পাঠের জন্য সংশোধনী আইন/গেজেট যাচাই করতে হবে।",
+  "items": [
+    {
+      "section": 2,
+      "title": "সংজ্ঞাসমূহে ব্যাপক সংশোধন",
+      "change": "ধারা ২-এর একাধিক সংজ্ঞা প্রতিস্থাপন, সংশোধন, সংযোজন ও বিলুপ্ত করা হয়েছে। সংশ্লিষ্ট সংজ্ঞার দফা নম্বর ও পরিপত্রের ব্যাখ্যা মূল আইনের পাঠ থেকে পৃথকভাবে দেখুন.",
+      "circularPage": 12,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 4,
+      "title": "আয়কর কর্তৃপক্ষের গঠন",
+      "change": "আয়কর কর্তৃপক্ষের তালিকা ও পদবিন্যাসে সংশোধন/প্রতিস্থাপন।",
+      "circularPage": 27,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 8,
+      "title": "আয়কর কর্তৃপক্ষের দায়িত্ব ও কার্যাবলি",
+      "change": "সদস্য (কর) ও সংশ্লিষ্ট কর্তৃপক্ষের দায়িত্ব/কার্যাবলির পরিধিতে সংশোধন।",
+      "circularPage": 27,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 18,
+      "title": "কর ধার্যকরণ",
+      "change": "উপ-ধারা (৩)-এর দফা (গ) প্রতিস্থাপন; রিটার্নভিত্তিক কর ধার্য, আরোপ, পরিশোধ বা সংগ্রহের বিষয় স্পষ্ট করা হয়েছে।",
+      "circularPage": 27,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 19,
+      "title": "অতিরিক্ত কর আরোপ",
+      "change": "কর পরিশোধ না হলে উপকর কমিশনারের নোটিশ, শুনানির সুযোগ এবং কর নির্ধারণের বিধান সংযোজন।",
+      "circularPage": 28,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 22,
+      "title": "সংরক্ষিত আয়, সঞ্চিতি ও উদ্বৃত্তের উপর কর",
+      "change": "ধারা প্রতিস্থাপন; তালিকাভুক্ত কোম্পানির লভ্যাংশ বিতরণ-সংক্রান্ত নতুন বিধান।",
+      "circularPage": 28,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 23,
+      "title": "স্টক লভ্যাংশের উপর কর",
+      "change": "ধারা প্রতিস্থাপন; স্টক/বোনাস লভ্যাংশের কর-ব্যবস্থা সংশোধন।",
+      "circularPage": 29,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 27,
+      "title": "বাংলাদেশে উপচিত/উদ্ভূত বলিয়া গণ্য আয়",
+      "change": "ধারার বিধানে সংশোধন।",
+      "circularPage": 29,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 30,
+      "title": "আয়ের খাতসমূহ",
+      "change": "আয়ের খাতসমূহ সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 30,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 32,
+      "title": "চাকরি হইতে আয়",
+      "change": "চাকরি হইতে আয় গণনা-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 30,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 35,
+      "title": "সংজ্ঞা",
+      "change": "ধারা ৩৫-এর সংজ্ঞা/পরিভাষায় সংশোধন।",
+      "circularPage": 30,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 36,
+      "title": "ভাড়া হইতে আয়",
+      "change": "ভাড়া হইতে আয় গণনা-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 31,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 37,
+      "title": "মোট ভাড়ামূল্য",
+      "change": "ধারা প্রতিস্থাপন; মোট ভাড়ামূল্য নিরূপণের পদ্ধতি পুনর্বিন্যস্ত।",
+      "circularPage": 32,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 39,
+      "title": "বিশেষ ভাড়া হইতে আয়",
+      "change": "বিশেষ ভাড়া হইতে আয় গণনা-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 33,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 40,
+      "title": "কৃষি হইতে আয়",
+      "change": "কৃষি আয় গণনা-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 37,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 41,
+      "title": "উৎসে কর কর্তন না করার ফলাফল",
+      "change": "উপ-ধারা (৬) প্রতিস্থাপন।",
+      "circularPage": 38,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 45,
+      "title": "ব্যবসা বা পেশা হইতে আয়",
+      "change": "দফা (খ) প্রতিস্থাপন; ব্যবসায়ী/পেশাজীবী সংগঠনের নির্দিষ্ট সেবা-আয় সম্পর্কিত পরিধি সম্প্রসারিত।",
+      "circularPage": 39,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 46,
+      "title": "ব্যবসা বা পেশা হইতে আয়ের বিশেষ ক্ষেত্র",
+      "change": "বিশেষ ক্ষেত্রসমূহে সংশোধন।",
+      "circularPage": 39,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 52,
+      "title": "সুদ বা মুনাফার বিশেষ বিয়োজন",
+      "change": "সুদ/মুনাফা-সংক্রান্ত বিশেষ বিয়োজন গণনায় সংশোধন।",
+      "circularPage": 44,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 53,
+      "title": "সুদ অনুমোদনের বিশেষ সীমা",
+      "change": "সুদ অনুমোদনের ক্ষেত্রে বিশেষ সীমায় সংশোধন।",
+      "circularPage": 44,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 55,
+      "title": "কতিপয় ক্ষেত্রে বিয়োজন অননুমোদন",
+      "change": "ব্যবসা/পেশার ব্যয়, অংশ ৭-এর বিধান, পারকুইজিট, আপ্যায়ন, ফার্মাসিউটিক্যাল নমুনা ও প্রচার ব্যয়ের সীমা বিষয়ে সংশোধন/স্পষ্টীকরণ।",
+      "circularPage": 45,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 56,
+      "title": "উৎসে কর কর্তন/সংগ্রহে ব্যর্থতার ফল",
+      "change": "ধারা প্রতিস্থাপন; উৎসে কর-সংক্রান্ত ব্যর্থতার ক্ষেত্রে কর আরোপের বিধান সংশোধন।",
+      "circularPage": 47,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 58,
+      "title": "মূলধনী আয় পরিগণনা",
+      "change": "মূলধনী আয় নিরূপণে সংশোধন; ডেভেলপারের সঙ্গে বিশেষায়িত চুক্তি ও ব্যক্তিগত মূল্যবান সম্পদ হস্তান্তর বিষয়ে ব্যাখ্যা।",
+      "circularPage": 51,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 61,
+      "title": "মূলধনী আয় নির্ধারণে অন্যান্য বিষয়",
+      "change": "ধারা ৬১-এ সংশোধন।",
+      "circularPage": 53,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 66,
+      "title": "অন্যান্য উৎস হইতে আয়",
+      "change": "অন্যান্য উৎসের আয়-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 55,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 67,
+      "title": "অন্যান্য উৎসের বিশেষ ক্ষেত্র",
+      "change": "বিশেষ ক্ষেত্রের বিধানে সংশোধন।",
+      "circularPage": 55,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 70,
+      "title": "ক্ষতির সমন্বয় ও জের টানা",
+      "change": "“ক্ষতি” পরিভাষা, ব্যবসা/পেশার ক্ষতি এবং ক্ষতি সমন্বয়/জের টানার বিধানে সংশোধন।",
+      "circularPage": 56,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 72,
+      "title": "হিসাব ও দলিল সংরক্ষণ",
+      "change": "নতুন ধারা ৭২ক সংযোজন—হিসাব, দলিল, বিল-ভাউচার ইত্যাদি সংরক্ষণের মেয়াদ ও পদ্ধতি।",
+      "circularPage": 58,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 73,
+      "title": "নিরীক্ষাকৃত আর্থিক প্রতিবেদন দাখিল",
+      "change": "ধারা প্রতিস্থাপন; কোম্পানি ইত্যাদির নিরীক্ষাকৃত আর্থিক প্রতিবেদন দাখিলের বিধান।",
+      "circularPage": 59,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 74,
+      "title": "দীর্ঘমেয়াদি চুক্তির হিসাবরক্ষণ",
+      "change": "দীর্ঘমেয়াদি চুক্তির ক্ষেত্রে হিসাবরক্ষণ পদ্ধতিতে সংশোধন।",
+      "circularPage": 61,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 78,
+      "title": "সাধারণ কর রেয়াত",
+      "change": "কতিপয় বিনিয়োগ ও ব্যয়ের ক্ষেত্রে কর রেয়াতের বিধানে সংশোধন।",
+      "circularPage": 61,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 79,
+      "title": "সমবায় সমিতির আয় অব্যাহতি",
+      "change": "কতিপয় আয়ের অব্যাহতি-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 63,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 84,
+      "title": "অনুমোদিত কর অবকাশপ্রাপ্ত সত্তার আয়",
+      "change": "আয় পরিগণনা-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 63,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 97,
+      "title": "স্থানীয় ঋণপত্রের বিপরীতে পরিশোধিত অর্থ",
+      "change": "উৎসে কর কর্তন-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 63,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 109,
+      "title": "ভাড়া হইতে উৎসে কর কর্তন",
+      "change": "উৎসে কর কর্তন-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 64,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 111,
+      "title": "সম্পত্তি অধিগ্রহণের ক্ষতিপূরণ",
+      "change": "উৎসে কর কর্তন-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 64,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 112,
+      "title": "নগদ রপ্তানি ভর্তুকি",
+      "change": "উৎসে কর কর্তন-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 65,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 112,
+      "title": "নতুন ধারা ১১২ক — স্বর্ণ, রৌপ্য, অলংকার ও মূল্যবান পাথর ক্রয়",
+      "change": "নতুন ধারা ১১২ক সংযোজন; ক্রয়ের সময় উৎসে কর কর্তনের বিধান।",
+      "circularPage": 65,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false,
+      "provision": "১১২ক"
+    },
+    {
+      "section": 114,
+      "title": "বিদ্যুৎ ক্রয়ের বিপরীতে কর কর্তন",
+      "change": "উৎসে কর কর্তনে সংশোধন।",
+      "circularPage": 65,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 117,
+      "title": "লভ্যাংশ হইতে কর কর্তন",
+      "change": "উৎসে কর কর্তনের বিধানে সংশোধন।",
+      "circularPage": 66,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 118,
+      "title": "লটারি ইত্যাদি হইতে আয়",
+      "change": "উৎসে কর কর্তনের বিধানে সংশোধন।",
+      "circularPage": 66,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 119,
+      "title": "অনিবাসীদের আয়",
+      "change": "অনিবাসীদের আয় হইতে কর কর্তন/সংগ্রহের বিধানে সংশোধন।",
+      "circularPage": 66,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 124,
+      "title": "বিদেশ হইতে প্রেরিত অর্থ",
+      "change": "সেবা, রেভিনিউ শেয়ারিং ইত্যাদির বিপরীতে বিদেশ থেকে প্রেরিত আয় হইতে কর কর্তনে সংশোধন।",
+      "circularPage": 67,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 125,
+      "title": "সম্পত্তি হস্তান্তর",
+      "change": "সম্পত্তি হস্তান্তর ইত্যাদি হইতে কর সংগ্রহে সংশোধন; প্রতিটি দলিলের বিপরীতে ই-চালানের বিধান।",
+      "circularPage": 68,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 130,
+      "title": "ইট প্রস্তুতকারক",
+      "change": "ইট প্রস্তুতকারকের নিকট হইতে কর সংগ্রহে সংশোধন; ইটভাটার ধরনভিত্তিক অগ্রিম কর ও লাইসেন্সের সঙ্গে কর পরিশোধের সংযোগ ব্যাখ্যা।",
+      "circularPage": 69,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 130,
+      "title": "নতুন ধারা ১৩০ক — খুচরা বিক্রেতার অগ্রিম কর",
+      "change": "নতুন ধারা ১৩০ক সংযোজন।",
+      "circularPage": 70,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false,
+      "provision": "১৩০ক"
+    },
+    {
+      "section": 131,
+      "title": "ট্রেড লাইসেন্স নবায়ন",
+      "change": "ট্রেড লাইসেন্স নবায়নের সময় কর সংগ্রহে সংশোধন।",
+      "circularPage": 73,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 137,
+      "title": "নতুন ধারা ১৩৭ক — নিবন্ধিত ক্লাবের সদস্য",
+      "change": "নতুন ধারা ১৩৭ক সংযোজন।",
+      "circularPage": 73,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false,
+      "provision": "১৩৭ক"
+    },
+    {
+      "section": 138,
+      "title": "বাণিজ্যিক মোটরযান",
+      "change": "বাণিজ্যিকভাবে পরিচালিত মোটরযান হইতে কর সংগ্রহে সংশোধন।",
+      "circularPage": 74,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 138,
+      "title": "নতুন ধারা ১৩৮ক — বেসরকারি আকাশযান",
+      "change": "নতুন ধারা ১৩৮ক সংযোজন।",
+      "circularPage": 76,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false,
+      "provision": "১৩৮ক"
+    },
+    {
+      "section": 140,
+      "title": "সংজ্ঞা",
+      "change": "ধারা ১৪০-এর সংজ্ঞায় সংশোধন।",
+      "circularPage": 77,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 147,
+      "title": "উৎসে কর কর্তন/সংগ্রহ যাচাই",
+      "change": "যাচাই ও প্রবেশ-সংক্রান্ত ক্ষমতা, বাধা/অসহযোগিতার জরিমানা এবং সংশ্লিষ্ট সময়ের তথ্য প্রদানের বিধান সংশোধন/সংযোজন।",
+      "circularPage": 78,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 153,
+      "title": "মোটরযানের মালিকের অগ্রিম কর",
+      "change": "অগ্রিম কর সংগ্রহে সংশোধন।",
+      "circularPage": 78,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 153,
+      "title": "নতুন ধারা ১৫৩ক — আর্মার্ড ভ্যানের মালিক",
+      "change": "নতুন ধারা ১৫৩ক সংযোজন।",
+      "circularPage": 80,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false,
+      "provision": "১৫৩ক"
+    },
+    {
+      "section": 154,
+      "title": "অগ্রিম কর পরিশোধ",
+      "change": "অগ্রিম কর পরিশোধ-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 81,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 155,
+      "title": "অগ্রিম করের পরিমাণ ও সময়",
+      "change": "পরিমাণ ও পরিশোধের সময়-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 81,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 162,
+      "title": "অগ্রিম করের ঘাটতিতে সুদ",
+      "change": "ঘাটতি থাকিলে সুদ প্রদেয় হওয়ার বিধানে সংশোধন।",
+      "circularPage": 82,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 163,
+      "title": "ন্যূনতম কর",
+      "change": "ধারা প্রতিস্থাপন; ন্যূনতম করের বিধান পুনর্বিন্যস্ত।",
+      "circularPage": 82,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 166,
+      "title": "রিটার্ন দাখিল",
+      "change": "রিটার্ন দাখিলের বিধানে সংশোধন।",
+      "circularPage": 90,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 167,
+      "title": "সম্পদ ও দায়ের বিবরণী",
+      "change": "বিবরণী দাখিলের বিধানে সংশোধন।",
+      "circularPage": 90,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 168,
+      "title": "জীবনযাপন-সংশ্লিষ্ট ব্যয়",
+      "change": "ব্যয় বিবরণী দাখিলের বিধানে সংশোধন।",
+      "circularPage": 91,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 169,
+      "title": "রিটার্ন দাখিলের সাধারণ নিয়ম",
+      "change": "সাধারণ নিয়মাবলিতে সংশোধন।",
+      "circularPage": 91,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 170,
+      "title": "রিটার্ন দাখিলের সময়সীমা",
+      "change": "ধারা প্রতিস্থাপন; করদাতার শ্রেণিভেদে সময়সীমা নির্ধারণ ও সরকারি ছুটির পরবর্তী কর্মদিবস-সংক্রান্ত ব্যাখ্যা।",
+      "circularPage": 92,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 170,
+      "title": "নতুন ধারা ১৭০ক — রিটার্ন দাখিল পদ্ধতি",
+      "change": "নতুন ধারা ১৭০ক সংযোজন।",
+      "circularPage": 96,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false,
+      "provision": "১৭০ক"
+    },
+    {
+      "section": 171,
+      "title": "রিটার্ন দাখিলের সময় কর পরিশোধ",
+      "change": "রিটার্ন দাখিলের সময় কর পরিশোধ-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 97,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 172,
+      "title": "বিশেষ পরিস্থিতিতে রিটার্ন",
+      "change": "ধারা প্রতিস্থাপন; নির্দিষ্ট পরিস্থিতিতে উপকর কমিশনারের নোটিশের প্রেক্ষিতে রিটার্ন দাখিল।",
+      "circularPage": 98,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 173,
+      "title": "রিটার্ন দাখিলের আগে কর ও সারচার্জ",
+      "change": "কর ও সারচার্জ পরিশোধ-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 99,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 174,
+      "title": "কর পরিশোধ",
+      "change": "ধারা প্রতিস্থাপন।",
+      "circularPage": 100,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 175,
+      "title": "সাধারণ ও সংশোধিত রিটার্ন",
+      "change": "ধারা প্রতিস্থাপন; বিশেষ বিধানাবলি পুনর্বিন্যস্ত।",
+      "circularPage": 102,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 176,
+      "title": "অসম্পূর্ণ রিটার্নের ফল",
+      "change": "অসম্পূর্ণ রিটার্ন-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 103,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 177,
+      "title": "উৎসে করের রিটার্ন",
+      "change": "উৎসে করের রিটার্ন-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 104,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 180,
+      "title": "স্বনির্ধারণী",
+      "change": "স্বনির্ধারণী-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 104,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 183,
+      "title": "উপকর কমিশনার কর্তৃক কর নির্ধারণ",
+      "change": "কর নির্ধারণ-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 105,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 184,
+      "title": "সর্বোত্তম বিচারভিত্তিক কর নির্ধারণ",
+      "change": "ধারা প্রতিস্থাপন।",
+      "circularPage": 106,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 185,
+      "title": "সাময়িক কর নির্ধারণ",
+      "change": "সাময়িক কর নির্ধারণে সংশোধন।",
+      "circularPage": 107,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 188,
+      "title": "ফার্মের গঠন পরিবর্তন",
+      "change": "গঠন পরিবর্তনের ক্ষেত্রে কর নির্ধারণে সংশোধন।",
+      "circularPage": 107,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 189,
+      "title": "উত্তরাধিকারী নতুন ফার্ম",
+      "change": "উত্তরাধিকারী নতুন ফার্মের ক্ষেত্রে কর নির্ধারণে সংশোধন।",
+      "circularPage": 107,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 190,
+      "title": "মৃত্যু ব্যতীত উত্তরাধিকারসূত্রে ব্যবসা",
+      "change": "কর নির্ধারণে সংশোধন।",
+      "circularPage": 108,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 191,
+      "title": "বন্ধ ব্যবসা",
+      "change": "কর নির্ধারণে সংশোধন।",
+      "circularPage": 108,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 193,
+      "title": "বাংলাদেশ ত্যাগকারী ব্যক্তি",
+      "change": "কর নির্ধারণে সংশোধন।",
+      "circularPage": 109,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 195,
+      "title": "স্পট কর নির্ধারণ",
+      "change": "কর নির্ধারণে সংশোধন।",
+      "circularPage": 109,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 197,
+      "title": "কর নির্ধারণের সময়সীমা",
+      "change": "ধারা প্রতিস্থাপন; রিটার্ন প্রসেসিং ও কর নির্ধারণ সম্পন্ন করার সময়সীমা পুনর্নির্ধারণ।",
+      "circularPage": 109,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 200,
+      "title": "নতুন ধারা ২০০ক — ডিজিটাল পদ্ধতিতে তথ্য সরবরাহ",
+      "change": "নতুন ধারা ২০০ক সংযোজন।",
+      "circularPage": 111,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false,
+      "provision": "২০০ক"
+    },
+    {
+      "section": 205,
+      "title": "জরিপের ক্ষমতা",
+      "change": "জরিপ-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 111,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 206,
+      "title": "তল্লাশি ও জব্দ করার ক্ষমতা",
+      "change": "ক্ষমতা-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 112,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 207,
+      "title": "জব্দকৃত আয়-সম্পর্কিত রেকর্ড",
+      "change": "রেকর্ড হস্তান্তর-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 113,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 208,
+      "title": "জব্দকৃত আয় সংরক্ষণের সময়সীমা",
+      "change": "সংরক্ষণকাল-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 114,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 209,
+      "title": "জব্দকৃত সম্পদের ব্যবস্থা",
+      "change": "সম্পদের ব্যবস্থা-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 114,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 210,
+      "title": "অধিকৃত সম্পদের ব্যবস্থা",
+      "change": "সম্পদের ব্যবস্থা-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 116,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 212,
+      "title": "কর/অন্যান্য অঙ্ক পরিশোধ এড়ানো",
+      "change": "ধারা সংশোধন।",
+      "circularPage": 116,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 215,
+      "title": "সরাসরি আদায় ও প্রত্যর্পণ",
+      "change": "সরাসরি আদায় ও প্রত্যর্পণ-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 117,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 218,
+      "title": "সার্টিফিকেট প্রত্যাহার ও কার্যক্রম স্থগিত",
+      "change": "উপ-ধারা (১)-এ “ইমপ্লিমেন্টেশন প্রদান” পরিবর্তে “অবহিত” শব্দ প্রতিস্থাপন।",
+      "circularPage": 117,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 220,
+      "title": "জেলা কালেক্টরের মাধ্যমে কর আদায়",
+      "change": "কর আদায়ের আগে ট্যাক্স রিকভারি অফিসারের নিকট সার্টিফিকেট প্রেরণ ও সংশ্লিষ্ট ধাপ সম্পন্নের শর্ত সংযোজন।",
+      "circularPage": 118,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 226,
+      "title": "প্রত্যর্পণ দাবি",
+      "change": "শিরোনামসহ ধারা প্রতিস্থাপন।",
+      "circularPage": 118,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 233,
+      "title": "সংজ্ঞা",
+      "change": "ধারা ২৩৩-এর সংজ্ঞায় সংশোধন।",
+      "circularPage": 118,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 250,
+      "title": "আপিল",
+      "change": "আপিল-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 119,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 252,
+      "title": "প্রতিনিধির দায়",
+      "change": "কতিপয় ক্ষেত্রে প্রতিনিধির দায়-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 119,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 253,
+      "title": "এজেন্ট হিসেবে বিবেচিত ব্যক্তি",
+      "change": "এজেন্ট হিসেবে বিবেচিত ব্যক্তির বিধানে সংশোধন।",
+      "circularPage": 120,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 254,
+      "title": "পরিশোধিত কর পুনরুদ্ধারে প্রতিনিধির অধিকার",
+      "change": "প্রতিনিধির অধিকার-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 120,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 256,
+      "title": "ফার্ম বন্ধ হলে অংশীদার/প্রমুখের দায়",
+      "change": "দায়-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 121,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 260,
+      "title": "অনিবাসীর বিমান পরিবহন ব্যবসা",
+      "change": "করদায়-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 121,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 263,
+      "title": "উইথহোল্ডার শনাক্তকরণ নম্বর",
+      "change": "উইথহোল্ডার শনাক্তকরণ নম্বর-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 122,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 264,
+      "title": "রিটার্ন দাখিলের প্রমাণ",
+      "change": "প্রমাণ দাখিলের বাধ্যবাধকতায় সংশোধন।",
+      "circularPage": 122,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 265,
+      "title": "রিটার্ন দাখিলের প্রমাণ প্রদর্শন",
+      "change": "প্রমাণ প্রদর্শন-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 123,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 286,
+      "title": "আপিল কর্তৃপক্ষের নিকট আপিল",
+      "change": "আপিল-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 123,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 289,
+      "title": "আপিলের সিদ্ধান্ত",
+      "change": "সিদ্ধান্ত-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 124,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 290,
+      "title": "ট্যাক্স রিকভারি অফিসারের আদেশের বিরুদ্ধে আপিল",
+      "change": "আপিল-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 125,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 291,
+      "title": "আপিল ট্রাইব্যুনালে আপিল",
+      "change": "আপিল-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 125,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 292,
+      "title": "আপিল ট্রাইব্যুনালে আপিল",
+      "change": "আপিল-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 127,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 293,
+      "title": "হাইকোর্ট বিভাগে রেফারেন্স",
+      "change": "রেফারেন্স-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 128,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 297,
+      "title": "বিকল্প বিরোধ নিষ্পত্তি",
+      "change": "বিকল্প বিরোধ নিষ্পত্তি-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 129,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 298,
+      "title": "বিকল্প বিরোধ নিষ্পত্তির প্রয়োগ",
+      "change": "প্রয়োগ-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 129,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 304,
+      "title": "বিকল্প বিরোধ নিষ্পত্তির সিদ্ধান্ত",
+      "change": "প্রক্রিয়ার সিদ্ধান্ত-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 129,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 305,
+      "title": "মীমাংসার ফলাফল",
+      "change": "মীমাংসার ফল-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 130,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 324,
+      "title": "মামলা পরিচালনার অনুমোদন",
+      "change": "অনুমোদন-সংক্রান্ত বিধানে সংশোধন।",
+      "circularPage": 130,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    },
+    {
+      "section": 334,
+      "title": "ত্রুটি সংশোধন ও সময়সীমা বৃদ্ধির ক্ষমতা",
+      "change": "সময়সীমা বৃদ্ধি/তামাদি প্রযোজনের ক্ষমতায় সংশোধন।",
+      "circularPage": 131,
+      "effective": "২০২৬-২০২৭ করবর্ষ / পরিপত্রে উল্লিখিত কার্যকারিতা অনুযায়ী",
+      "kind": "amendment-note",
+      "exactTextIncluded": false
+    }
+  ]
+}
