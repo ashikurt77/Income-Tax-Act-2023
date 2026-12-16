@@ -1,7 +1,7 @@
-const CACHE_NAME = 'income-tax-act-2023-v9';
+const CACHE_NAME = 'income-tax-act-2023-v10';
 const CORE_ASSETS = [
   './', './index.html', './manifest.webmanifest', './sections.json',
-  './pages.json', './audit.json', './explanations.json', './amendments.json', './Income Tax 2023.PDF',
+  './pages.json', './audit.json', './explanations.json', './amendments.json', './amendment_diffs.json', './Income Tax 2023.PDF', './Income Tax Circular 2026-2027.pdf',
   './icons/icon-192.png', './icons/icon-512.png'
 ];
 
