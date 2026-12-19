@@ -1,0 +1,163 @@
+{
+  "title": "Finance Act 2026 — Income Tax amendment batch manifest (updated)",
+  "act": "Finance Act, 2026 (Act No. 96 of 2026)",
+  "income_tax_act_amendment_range": "Finance Act sections 23–159",
+  "standalone_finance_act_provision": "Finance Act section 160 (tax rates, surcharge and rebates)",
+  "source_batches": [
+    {
+      "file": "finance_act_2026_section23_batch1.json",
+      "record_count": null,
+      "schema": "legacy_or_other_schema",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_section24_batch2.json",
+      "record_count": null,
+      "schema": "legacy_or_other_schema",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_section25_batch3.json",
+      "record_count": null,
+      "schema": "legacy_or_other_schema",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_section26_batch4.json",
+      "record_count": null,
+      "schema": "legacy_or_other_schema",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_section27_batch5.json",
+      "record_count": null,
+      "schema": "legacy_or_other_schema",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_section28_batch6.json",
+      "record_count": null,
+      "schema": "legacy_or_other_schema",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_section29_batch7.json",
+      "record_count": null,
+      "schema": "legacy_or_other_schema",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_section30_batch8.json",
+      "record_count": null,
+      "schema": "legacy_or_other_schema",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_section31_batch9.json",
+      "record_count": null,
+      "schema": "legacy_or_other_schema",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_section32_batch10.json",
+      "record_count": null,
+      "schema": "legacy_or_other_schema",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_sections33_37_batch11-15.json",
+      "record_count": null,
+      "schema": "legacy_or_other_schema",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_sections38_45_batch16-23.json",
+      "record_count": null,
+      "schema": "legacy_or_other_schema",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_sections46_55_batch24-33.json",
+      "record_count": null,
+      "schema": "legacy_or_other_schema",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_sections56_80_batch.json",
+      "record_count": 25,
+      "schema": "records",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_sections81_95_batch.json",
+      "record_count": 15,
+      "schema": "records",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_sections96_110_batch.json",
+      "record_count": 15,
+      "schema": "records",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_sections111_125_batch.json",
+      "record_count": 15,
+      "schema": "records",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_sections126_140_batch.json",
+      "record_count": 15,
+      "schema": "records",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    },
+    {
+      "file": "finance_act_2026_sections141_160_batch.json",
+      "record_count": 20,
+      "schema": "records",
+      "old_text_populated": 0,
+      "new_text_populated": 0,
+      "diff_populated": 0
+    }
+  ],
+  "coverage_note": "Previously missing sections 56–80 now have a standalone batch. This manifest confirms files exist; it does not assert every statutory provision is fully transcribed.",
+  "integration_status": "Not integrated into the GitHub PWA.",
+  "quality_warning": "Multiple legacy JSON schemas remain. Newer batches generally contain summaries only; old_text, new_text and word-level diff fields are still empty. Normalize and compare against the consolidated Income Tax Act text effective 30 June 2026 before production use."
+}
